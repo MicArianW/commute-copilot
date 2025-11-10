@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Commute Co‑Pilot</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --bg: #ffffff;
+        --card: #f3f4f6;
+        --muted: #6b7280;
+        --text: #111827;
+        --brand: #2563eb;
+        --accent: #059669;
+        --danger: #dc2626;
+      }
+      
+      /* reset + base */
+      * { box-sizing: border-box; }
+      
+      body {
+        margin: 0;
+        font-family: Inter, system-ui, Arial;
+        background: var(--bg);
+        color: var(--text);
+      }
+      
+      /* container */
+      .container {
+        max-width: 1000px;
+        margin: 0 auto;
+        padding: 24px;
+      }
+      
+      /* header */
+      header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 16px;
+      }
+      
+      .logo {
+        font-weight: 800;
+        letter-spacing: .4px;
+        font-size: 20px;
+        color: var(--text);
+      }
+      
+      .tag {
+        background: rgba(37, 99, 235, .1);
+        color: var(--brand);
+        border: 1px solid rgba(37, 99, 235, .3);
+        padding: 6px 10px;
+        border-radius: 999px;
+        font-size: 12px;
+      }
+      
+      /* card */
+      .card {
+        background: var(--card);
+        border: 1px solid #e5e7eb;
+        border-radius: 16px;
+        padding: 18px;
+        box-shadow: 0 3px 12px rgba(0,0,0,.06);
+      }
+      
+      /* text */
+      h1 { margin: 6px 0 10px; font-size: 28px; color: var(--text); }
+      .muted { color: var(--muted); }
+      
+      /* grid / rows */
+      .row { display: grid; gap: 12px; grid-template-columns: 1fr 1fr; }
+      .grid { display: grid; gap: 12px; grid-template-columns: repeat(3,1fr); }
+      
+      /* inputs */
+      input, select, button, textarea {
+        width: 100%;
+        padding: 12px 14px;
+        border-radius: 12px;
+        border: 1px solid #d1d5db;
+        background: white;
+        color: var(--text);
+        outline: none;
+      }
+      
+      /* buttons */
+      button { cursor: pointer; font-weight: 600; }
+      
+      button.primary {
+        background: var(--brand);
+        color: white;
+        border: none;
+      }
+      
+      button.ghost {
+        background: white;
+        border: 1px solid #d1d5db;
+      }
+      
+      /* pill */
+      .pill {
+        display: inline-block;
+        padding: 6px 10px;
+        background: #e5e7eb;
+        border-radius: 999px;
+        margin-right: 8px;
+        font-size: 12px;
+      }
+      
+      /* timer */
+      .timer {
+        font-size: 42px;
+        font-weight: 800;
+        letter-spacing: 1px;
+        margin: 8px 0;
+      }
+      
+      /* notes */
+      .notes { max-height: 200px; overflow: auto; }
+      
+      @media(max-width:800px) {
+        .row, .grid { grid-template-columns: 1fr; }
+      }
+      
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
